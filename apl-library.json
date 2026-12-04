@@ -1,0 +1,20 @@
+{
+  "name": "pulsar_client",
+  "package": "pulsar-client",
+  "version": "1.0.0",
+  "title": "مكتبة pulsar_client — مكتبة pulsar للغة APL للغة APL",
+  "description": "مكتبة pulsar للغة APL. كلمات عربية للغة APL تلف حزمة pulsar.",
+  "entry": "pulsar_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pulsar-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pulsar_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pulsar_client"
+}
